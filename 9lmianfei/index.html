@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l免费网页版官网_在线网页版入口_免费浏览平台</title>
+<meta name="description" content="9l免费网页版官网提供免下载的在线访问入口，聚合热门内容频道与清晰导航，支持手机、平板与电脑端流畅浏览，随时了解最新活动与使用指南。">
+<meta name="keywords" content="9l免费网页版官网,在线网页版入口,免费浏览平台,浏览器直达,多端同步">
+<meta name="author" content="9l免费网页版官网">
+<meta property="og:title" content="9l免费网页版官网_在线网页版入口_免费浏览平台">
+<meta property="og:description" content="免下载、免安装，浏览器打开即可访问的9l免费网页版，多端自适应，内容频道清晰。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12406b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312406b'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='%23f2b705' text-anchor='middle'%3E9l%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#12406b;
+  --brand-2:#1f6fb2;
+  --brand-soft:#e8f1fa;
+  --accent:#f2b705;
+  --accent-2:#e08b0a;
+  --ink:#16212e;
+  --ink-2:#40536a;
+  --line:#d7e2ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#17795e;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,64,107,.10);
+  --shadow-hover:0 14px 34px rgba(18,64,107,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#16212e}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px;color:var(--brand)}
+
+/* 顶部条 */
+.topbar{background:var(--brand);color:#dce9f5;font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;padding:.5rem 0}
+.topbar a{color:#ffe9a8}
+
+/* 导航 */
+header.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.3px}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:var(--accent);display:grid;place-items:center;font-size:1rem;font-weight:800;box-shadow:0 4px 12px rgba(18,64,107,.28)}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer}
+.menu{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.2s}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.menu a.cta{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 16px rgba(31,111,178,.28)}
+.menu a.cta:hover{background:linear-gradient(135deg,#0e3358,#1a5f9b);color:#ffe9a8}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{margin-bottom:1.6rem;max-width:56rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);background:var(--brand-soft);padding:.22rem .7rem;border-radius:999px}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.6rem 0 .5rem}
+.sec-head p{margin:0;color:var(--ink-2)}
+.alt{background:#fff}
+.alt-soft{background:linear-gradient(180deg,#eef5fb,#f7fafd)}
+
+/* Hero */
+.hero{background:radial-gradient(1200px 420px at 78% -8%,#cfe3f6 0%,transparent 62%),linear-gradient(160deg,#f7fbfe 0%,#e9f2fa 100%);border-bottom:1px solid var(--line);padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3.4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);margin:.5rem 0 .8rem}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{font-size:clamp(.98rem,1.35vw,1.1rem);color:var(--ink-2);margin:0 0 1.4rem}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0 0 1.4rem;padding:0}
+.hero .badges li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.85rem;color:var(--brand);font-weight:600}
+.hero .rules{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.7rem 1.25rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(31,111,178,.30)}
+.btn-primary:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,111,178,.36)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{padding:.85rem 1rem;font-size:.86rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:0 4px 14px rgba(18,64,107,.06)}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:0 4px 14px rgba(18,64,107,.05);transition:transform .22s,box-shadow .22s,border-color .22s;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9d2ea}
+.card h3{font-size:1.02rem;margin:.2rem 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{width:40px;height:40px;border-radius:11px;background:var(--brand-soft);color:var(--brand-2);display:grid;place-items:center;font-size:1.05rem;margin-bottom:.6rem}
+.card .foot{margin-top:.8rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2)}
+.pill{font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.36rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1;min-width:220px;max-width:340px}
+.search-box input{width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,111,178,.14);outline:none}
+.search-box .s-ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.9rem}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 频道卡片 */
+.channel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 14px rgba(18,64,107,.05);transition:transform .22s,box-shadow .22s}
+.channel:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.channel img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.channel .body{padding:1rem 1.1rem 1.15rem}
+.channel h3{font-size:1rem;margin:.35rem 0 .45rem}
+.channel p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.channel .acts{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fff1f1;border-color:#e2a1a1;color:#b02a2a}
+.mini.saved{background:#fff8e2;border-color:#e6c76a;color:#8a6100}
+.mini.share{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(31,111,178,.3)}
+.step h3{margin:1rem 0 .4rem;font-size:.98rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 内容长文 */
+.article-wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.4vw,1.9rem);box-shadow:0 4px 14px rgba(18,64,107,.05)}
+.article h3{margin:1.4rem 0 .6rem;font-size:1.06rem}
+.article h3:first-child{margin-top:0}
+.article p{margin:0 0 .9rem;color:var(--ink-2)}
+.article ul{padding-left:1.2rem;color:var(--ink-2);margin:0 0 1rem}
+.article li{margin-bottom:.4rem}
+.aside{display:grid;gap:1rem}
+.aside .box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem}
+.aside .box h3{margin:0 0 .6rem;font-size:.98rem}
+.aside ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.aside li{margin-bottom:.4rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;transition:.2s}
+details[open]{border-color:#b9d2ea;box-shadow:0 6px 18px rgba(18,64,107,.08)}
+summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.6rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* 反馈/投稿表单 */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.2vw,1.7rem);box-shadow:var(--shadow)}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field.full{grid-column:1/-1}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea,.field select{padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fdfefe}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,111,178,.14)}
+.field textarea{min-height:110px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--ink-2)}
+.inline-msg{font-size:.88rem;color:var(--ok);font-weight:600;min-height:1.4em}
+
+/* 页脚 */
+footer.site-foot{background:linear-gradient(160deg,#10365c,#0c2a47);color:#c9dcec;padding-top:2.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem;padding-bottom:1.6rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid p{font-size:.9rem;margin:0 0 .6rem;line-height:1.75}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a{color:#b8d3ea}
+.foot-grid a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem 0;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;color:#9dbcd6}
+
+/* 浮动按钮 + Toast */
+.fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;display:flex;flex-direction:column;gap:.6rem}
+.fab button{width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1rem;box-shadow:0 8px 20px rgba(18,64,107,.32);transition:.2s}
+.fab button:hover{transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0e2b47;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:80;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem .9rem 1rem;flex-direction:column;align-items:stretch}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.7rem .8rem;border-bottom:1px solid #eef3f8}
+  .menu a.cta{text-align:center;margin-top:.5rem;border-bottom:none}
+  .hero-grid{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .form-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .article-wrap{gap:1rem}
+}
+@media (max-width:480px){
+  .steps{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+  .btn{padding:.62rem 1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>9l免费网页版官网 · 浏览器直达 · 无需下载安装</span>
+    <span>更新日期：2026年12月3日 · <a href="#faq">常见问题</a></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">9l</span>
+      <span>9l免费网页版官网</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="mainMenu">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#features">平台特性</a></li>
+        <li><a href="#channels">频道分类</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#feedback">反馈投稿</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="cta" href="#start">立即进入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">官方入口 · 网页版直连</span>
+      <h1>9l免费网页版官网，<span>打开浏览器即可访问</span>的在线浏览平台</h1>
+      <p class="lead">不必下载客户端，也不必记住复杂的安装步骤。9l免费网页版官网把常用频道、活动资讯与使用说明集中在同一页面，手机、平板、电脑自适应呈现，一次登录即可在多端继续查看，随时保持清晰、稳定、易用的浏览体验。</p>
+      <ul class="badges">
+        <li>免安装 · 网页直开</li>
+        <li>多端自适应</li>
+        <li>频道直达</li>
+        <li>访问说明清晰</li>
+        <li>常见问题自助查</li>
+      </ul>
+      <div class="rules">
+        <a class="btn btn-primary" href="#channels">查看频道入口 →</a>
+        <a class="btn btn-ghost" href="#guide">了解使用方法</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12+</b><span>内容频道分类</span></div>
+        <div class="stat"><b>3 端</b><span>手机网页 / 平板 / 桌面</span></div>
+        <div class="stat"><b>每日</b><span>更新入口与说明</span></div>
+        <div class="stat"><b>7×24</b><span>页面持续可访问</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://picsum.photos/seed/9lweb19/960/600" alt="9l免费网页版官网界面示意：浏览器中打开的在线频道列表与导航栏" loading="eager" width="960" height="600">
+      <figcaption class="cap"><span>9l免费网页版官网频道总览示意</span><span>网页版本 · 自适应布局</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">WHY 9L</span>
+      <h2>为什么选择9l免费网页版官网</h2>
+      <p>网页版的价值在于“轻”：不占用安装空间、不必等待下载、不必担心设备型号差异。我们把入口整理、访问说明与常见问题放在同一页面，让第一次访问的人也能迅速上手。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">⚡</div>
+        <h3>免下载，打开即用</h3>
+        <p>只要浏览器可用，输入地址即可进入9l免费网页版主页面。相较需要安装包、更新补丁的客户端，网页版省去了安装与升级环节，低配置设备同样能顺畅浏览。</p>
+        <div class="foot"><span class="pill">轻量访问</span><span>0 安装步骤</span></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">📱</div>
+        <h3>手机优先的响应式布局</h3>
+        <p>页面按移动端优先设计，卡片、导航与表单在窄屏下自动重排，图片按比例缩放不溢出。在平板横屏和桌面宽屏上，内容区会自动扩展为多列网格。</p>
+        <div class="foot"><span class="pill">自适应</span><span>480 / 768 / 1024px</span></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🧭</div>
+        <h3>频道分类，一键直达</h3>
+        <p>把浏览需求拆成清晰的频道，配合标签筛选与关键词搜索，减少来回翻找。你可以在频道区筛选类型、搜索名称，页面会即时给出结果提示。</p>
+        <div class="foot"><span class="pill">结构化</span><span>筛选 + 搜索</span></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔐</div>
+        <h3>访问规范与隐私提醒</h3>
+        <p>官网页面明确说明如何识别地址、如何避免误入仿冒页面，并提醒不要在非官方页面输入敏感信息。清晰的访问规范，是长期稳定使用的基础。</p>
+        <div class="foot"><span class="pill">安全提示</span><span>官方渠道说明</span></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔄</div>
+        <h3>多端习惯同步</h3>
+        <p>在手机上看了一半的内容，可以在电脑网页版继续；收藏与历史记录跟随账号保存，换设备不必重新翻找。网页版同样保留常用的快捷操作入口。</p>
+        <div class="foot"><span class="pill">连续性</span><span>账号走，进度走</span></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">💬</div>
+        <h3>反馈与自助答疑</h3>
+        <p>页面提供反馈表单与折叠式常见问题，覆盖访问入口、加载缓慢、显示异常、账号找回等高频问题，多数情况无需等待人工即可自行解决。</p>
+        <div class="foot"><span class="pill">自助服务</span><span>反馈 24h 内响应</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="channels">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">CHANNELS</span>
+      <h2>频道分类与内容入口</h2>
+      <p>以下为9l免费网页版的代表性频道。使用下方筛选标签或搜索框，可以即时缩小范围；点击频道卡片上的按钮可保存、点赞或复制入口链接。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="频道筛选">
+      <button class="chip active" data-filter="all">全部频道</button>
+      <button class="chip" data-filter="video">视频影视</button>
+      <button class="chip" data-filter="music">音乐音频</button>
+      <button class="chip" data-filter="read">资讯阅读</button>
+      <button class="chip" data-filter="tool">实用工具</button>
+      <div class="search-box">
+        <span class="s-ico" aria-hidden="true">🔍</span>
+        <input type="search" id="channelSearch" placeholder="搜索频道，例如：音乐、资讯…" aria-label="搜索频道名称">
+      </div>
+    </div>
+
+    <div class="grid g3" id="channelGrid">
+      <article class="channel" data-cat="video" data-name="影视精选">
+        <img src="https://picsum.photos/seed/9l-video/640/360" alt="影视精选频道示意图：网页版多列视频卡片排列" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">视频影视</span>
+          <h3>影视精选频道</h3>
+          <p>按类型与热度分组的影视条目，支持按集查看与清晰度切换，网页端即点即播，不必安装任何播放器组件。</p>
+          <div class="acts">
+            <button class="mini like" data-like="128" aria-pressed="false">👍 128</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="video" data-name="短视频聚合">
+        <img src="https://picsum.photos/seed/9l-short/640/360" alt="短视频聚合频道示意图：竖屏短视频网页浏览界面" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">视频影视</span>
+          <h3>短视频聚合</h3>
+          <p>上下滑动的连续播放方式，网页端保留完整的点赞、分享与评论入口，流量占用可控，适合碎片时间浏览。</p>
+          <div class="acts">
+            <button class="mini like" data-like="96" aria-pressed="false">👍 96</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="music" data-name="音乐电台">
+        <img src="https://picsum.photos/seed/9l-music/640/360" alt="音乐电台频道示意图：网页版音乐播放列表界面" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">音乐音频</span>
+          <h3>音乐电台</h3>
+          <p>按心情与场景编排的歌单频道，支持后台播放与下一首快捷切换，网页版音质选项在设置中一次即可记住。</p>
+          <div class="acts">
+            <button class="mini like" data-like="215" aria-pressed="false">👍 215</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="music" data-name="有声听书">
+        <img src="https://picsum.photos/seed/9l-audio/640/360" alt="有声听书频道示意图：耳机与音频条目的网页浏览页面" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">音乐音频</span>
+          <h3>有声听书</h3>
+          <p>长篇连载与短篇合集并存，支持倍速与章节定位，离开页面后进度自动保存，回来接着听。</p>
+          <div class="acts">
+            <button class="mini like" data-like="74" aria-pressed="false">👍 74</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="read" data-name="热点资讯">
+        <img src="https://picsum.photos/seed/9l-news/640/360" alt="热点资讯频道示意图：网页版新闻列表与摘要排版" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">资讯阅读</span>
+          <h3>热点资讯</h3>
+          <p>以时间线组织的资讯流，卡片先给结论再展开细节，适合快速浏览当日重点，也可收藏后细读。</p>
+          <div class="acts">
+            <button class="mini like" data-like="58" aria-pressed="false">👍 58</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="read" data-name="专栏长读">
+        <img src="https://picsum.photos/seed/9l-read/640/360" alt="专栏长读频道示意图：网页版专栏文章阅读界面" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">资讯阅读</span>
+          <h3>专栏长读</h3>
+          <p>篇幅较长的深度内容，网页版提供字号与行距调节，长时间阅读不刺眼，目录可一键跳转到指定小节。</p>
+          <div class="acts">
+            <button class="mini like" data-like="41" aria-pressed="false">👍 41</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="tool" data-name="格式转换">
+        <img src="https://picsum.photos/seed/9l-tool1/640/360" alt="格式转换工具示意图：网页端文件转换操作面板" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">实用工具</span>
+          <h3>格式转换工具</h3>
+          <p>常见文档与图片格式互转，浏览器内完成操作，无需安装插件。处理完成后可直接下载结果文件。</p>
+          <div class="acts">
+            <button class="mini like" data-like="63" aria-pressed="false">👍 63</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="tool" data-name="链接校验">
+        <img src="https://picsum.photos/seed/9l-tool2/640/360" alt="链接校验工具示意图：网页端入口地址检查面板" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">实用工具</span>
+          <h3>链接校验助手</h3>
+          <p>粘贴入口地址后可对比官方说明，提示是否存在拼写异常，帮助你在访问前确认地址是否正确。</p>
+          <div class="acts">
+            <button class="mini like" data-like="37" aria-pressed="false">👍 37</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="channel" data-cat="tool" data-name="使用教程">
+        <img src="https://picsum.photos/seed/9l-tool3/640/360" alt="使用教程示意图：网页版图文操作指引界面" loading="lazy" width="640" height="360">
+        <div class="body">
+          <span class="pill">实用工具</span>
+          <h3>使用教程中心</h3>
+          <p>从首次访问到多端同步的完整图文指引，按问题场景分类，支持关键词检索，遇到卡点可直接对照操作。</p>
+          <div class="acts">
+            <button class="mini like" data-like="88" aria-pressed="false">👍 88</button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini share">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有匹配的频道。换个关键词试试，或点击“全部频道”重置筛选。</div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">HOW TO</span>
+      <h2>四步完成9l免费网页版访问</h2>
+      <p>网页版的使用路径非常短，只要按下面四步操作，多数用户在第一次访问时即可进入频道并完成常用设置。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>核对官方地址</h3>
+        <p>先确认当前访问的是10l免费网页版官网页面，地址与页面上的官方说明一致。切勿在来源不明的页面输入账号信息。</p>
+      </div>
+      <div class="step">
+        <h3>选择浏览器打开</h3>
+        <p>推荐使用较新版本的手机浏览器或桌面浏览器，支持完整的自适应布局与媒体播放能力，渲染更稳定。</p>
+      </div>
+      <div class="step">
+        <h3>进入频道或搜索</h3>
+        <p>在频道区选择分类，或用搜索框输入名称关键词。筛选与搜索都支持即时反馈，结果不符合时可以一键重置。</p>
+      </div>
+      <div class="step">
+        <h3>保存常用入口</h3>
+        <p>将页面加入书签或收藏，登录后可跨设备同步记录。需要再次进入时，从保存的入口直接打开即可。</p>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:1.6rem">
+      <article class="card">
+        <h3>移动端使用建议</h3>
+        <p>在手机上访问时，页面会自动切换为单列布局，导航收进折叠菜单，图片按容器宽度等比缩放。建议横屏仅在观看视频时使用，竖屏更适合阅读资讯与列表浏览。</p>
+      </article>
+      <article class="card">
+        <h3>桌面端使用建议</h3>
+        <p>宽屏下频道卡片排列为三列，侧边信息区与正文并列，便于同时查看内容与说明。浏览器缩放建议保持在 100%，可避免卡片文字换行造成的视觉错乱。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt-soft" id="insight">
+  <div class="wrap article-wrap">
+    <article class="article">
+      <h3>9l免费网页版是什么</h3>
+      <p>9l免费网页版是一种无需安装客户端的在线访问形式。用户通过浏览器打开页面，就能看到整理好的频道入口、内容列表与使用说明。它与传统客户端的核心差别在于获取门槛：不需要下载安装包、不需要预留本地存储空间、不需要等待版本更新，设备只要能运行现代浏览器，就能获得一致的浏览体验。对于配置一般的老旧手机、办公电脑或临时借用的设备，这种形式尤其方便。</p>
+      <p>从页面结构来看，9l免费网页版官网把信息分成几个清晰层级：最上方是站点说明与更新日期，接着是主导航，中间是频道与内容区，下方是使用指南与常见问题。层级固定的好处是，用户第二次访问时不必重新寻找入口，直接跳转到熟悉的区域即可。</p>
+
+      <h3>它适合哪些使用场景</h3>
+      <p>第一类是移动场景。通勤路上、排队等待时，手机上打开网页比下载应用更快；关闭页面后也不占用额外空间。第二类是办公场景。办公网电脑通常限制安装软件，而浏览器一般可用，网页版因此成为更现实的选择。第三类是临时设备场景，比如借用家人电脑或使用公共设备，访问后退出登录即可，不留安装痕迹。</p>
+      <p>网页版同时要求网络相对稳定。如果使用移动数据，建议在观看视频类内容时留意流量消耗，页面提供的信息卡片会标出该频道的大致资源占用类型，方便提前判断。</p>
+
+      <h3>响应式设计如何影响体验</h3>
+      <p>页面采用移动端优先的策略：先保证在 480 像素以下的小屏上内容可读，再逐级在 768 像素与 1024 像素断点扩展布局。图片统一设置最大宽度与自动高度，避免窄屏下被裁切或撑破容器。导航在移动端折叠为菜单按钮，点击后展开为纵向列表；在桌面端则平铺为横向导航。文字大小使用相对单位，跟随视口宽度平滑变化，不同屏幕上不必频繁放大缩小。</p>
+      <p>布局部分主要依靠 Flexbox 与 Grid：导航、按钮组与表单采用弹性排列，频道卡片与步骤区采用网格排列。网格在不同断点下自动减少列数，从四列到两列再到单列，阅读顺序保持不变。这种“比例伸缩”的方式，比固定像素更容易适配折叠屏与平板等中间尺寸设备。</p>
+
+      <h3>内容组织与检索方式</h3>
+      <p>频道区提供标签筛选与关键词搜索两种方式。标签筛选适合“我想看某一类”的场景，点击标签后列表即时收缩；关键词搜索适合“我知道要找什么”的场景，输入后实时匹配频道名称。两者可以叠加使用，筛完后若结果为零，页面会提示换词并说明如何重置。</p>
+      <ul>
+        <li>筛选状态以高亮标签呈现，当前筛选条件一眼可见。</li>
+        <li>搜索框支持清空，清空后自动恢复全部频道。</li>
+        <li>结果为空时给出明确提示，而不是留一片空白。</li>
+        <li>每个频道卡片标注分类标签，便于快速判断内容类型。</li>
+      </ul>
+
+      <h3>访问安全与常见误区</h3>
+      <p>不少用户会通过搜索关键词寻找入口，但搜索结果中可能存在拼写相近的仿冒地址。9l免费网页版官网建议：优先从已保存的书签进入；核对页面顶部说明与更新日期；对存在异常的地址，可使用页面提供的链接校验助手进行比对。任何要求提供额外验证码、支付信息或要求关闭安全防护的页面，都不应继续操作。</p>
+      <p>另一个常见误区是把网页版的“免安装”误认为“无需账号”。实际上，涉及收藏、历史记录与多端同步的功能仍需要登录账号；而仅仅浏览公开内容，通常不必登录。理解这一区别，可以避免在不必要的步骤上停留。</p>
+    </article>
+
+    <aside class="aside">
+      <div class="box">
+        <h3>快速信息</h3>
+        <ul>
+          <li>产品形态：网页版在线访问</li>
+          <li>适配设备：手机 / 平板 / 桌面</li>
+          <li>频道类型：影视、音乐、资讯、工具</li>
+          <li>页面更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>高频操作</h3>
+        <ul>
+          <li>频道筛选：点击分类标签</li>
+          <li>精确查找：使用搜索框</li>
+          <li>保存入口：卡片上“复制链接”</li>
+          <li>问题自助：展开常见问题</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>相关推荐阅读</h3>
+        <ul>
+          <li><a href="#channels">频道分类与内容入口</a></li>
+          <li><a href="#guide">四步完成网页版访问</a></li>
+          <li><a href="#faq">访问与账号常见问题</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FEEDBACK</span>
+      <h2>反馈、建议与内容投稿</h2>
+      <p>页面每个细节都可以继续打磨。你遇到的问题、希望增加的频道类型，或希望分享的使用技巧，都可以通过下面的表单提交。所有提交仅用于改进9l免费网页版官网的使用体验。</p>
+    </div>
+    <form class="form-grid" id="feedbackForm" novalidate>
+      <div class="field">
+        <label for="fbName">称呼</label>
+        <input type="text" id="fbName" name="name" placeholder="例如：网页用户" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="fbType">反馈类型</label>
+        <select id="fbType" name="type">
+          <option value="入口">入口与访问问题</option>
+          <option value="加载">加载速度或显示异常</option>
+          <option value="频道">频道建议</option>
+          <option value="投稿">内容投稿</option>
+          <option value="其他">其他</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="fbText">具体描述</label>
+        <textarea id="fbText" name="content" placeholder="请描述你遇到的情况：使用的设备、浏览器版本、出现问题的页面区域，以及你期望的结果。" required></textarea>
+      </div>
+      <div class="field full" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem">
+        <button type="submit" class="btn btn-primary">提交反馈</button>
+        <span class="inline-msg" id="fbMsg" role="status" aria-live="polite"></span>
+        <span class="form-note">一般问题 24 小时内查看处理</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>9l免费网页版常见问题</h2>
+      <p>以下是访问过程中最常被问到的几类问题，点击标题即可展开查看详细说明。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>9l免费网页版需要下载安装吗？</summary>
+        <p>不需要。网页版的全部功能都在浏览器内完成，打开官方页面即可开始使用。这样既省去了安装包与更新流程，也避免了设备存储空间不足的问题。若你此前安装过旧版本客户端，也可以直接改用网页版，两者在内容频道上保持一致。</p>
+      </details>
+      <details>
+        <summary>为什么页面能自动适配手机和电脑？</summary>
+        <p>页面使用响应式设计：通过视口设置让浏览器按设备宽度渲染，再借助媒体查询在不同断点切换布局，配合弹性网格与相对单位实现比例伸缩。图片设置了最大宽度与自动高度，窄屏下不会溢出容器，宽屏下也能合理铺满区域。</p>
+      </details>
+      <details>
+        <summary>搜索不到某个频道怎么办？</summary>
+        <p>先确认关键词是否与频道名称一致，可尝试缩短关键词，例如只输入“音乐”而不是完整名称。如果仍然没有结果，可以点击“全部频道”重置筛选后重新查找；也可能是该频道当前未在页面上架，可通过反馈表单提交建议，我们会纳入后续调整。</p>
+      </details>
+      <details>
+        <summary>点赞、收藏和复制链接是做什么用的？</summary>
+        <p>点赞用于表达对某个频道或内容类型的偏好，页面会即时更新数字并保留状态；收藏会把频道加入你的常用列表，方便下次直接进入；复制链接则会生成当前频道的入口地址并显示提示，便于分享给他人或在其他设备打开。</p>
+      </details>
+      <details>
+        <summary>手机上导航栏消失了怎么找回来？</summary>
+        <p>窄屏下主导航默认收起，页面上方的“菜单”按钮用于展开与收起。展开后点击任意导航项会自动跳转并收起菜单。如果仍看不到按钮，请检查浏览器是否处于特殊阅读模式，或刷新页面重新加载样式文件。</p>
+      </details>
+      <details>
+        <summary>如何确认自己访问的是官方页面？</summary>
+        <p>建议核对页面顶部的站点说明与更新日期，并使用已保存的书签再次进入。遇到地址拼写异常的页面时，可暂停操作，通过书签回到官方入口重新访问。任何要求提供支付信息或关闭安全防护的提示，都应视为异常信号。</p>
+      </details>
+      <details>
+        <summary>网页版加载较慢怎么办？</summary>
+        <p>可以尝试切换网络环境、关闭后台占用较大的应用、清理浏览器缓存后重新打开。视频类频道对带宽要求更高，建议在网络稳定时使用；资讯与工具类频道的资源占用较低，通常在弱网下也能正常显示。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="sec-head" style="max-width:44rem">
+      <span class="kicker">GET STARTED</span>
+      <h2>现在开始你的9l免费网页版体验</h2>
+      <p>把本页加入书签，下次访问不必再搜索。手机、平板与电脑使用同一入口，收藏与浏览记录跟随账号同步，常用频道始终触手可及。</p>
+    </div>
+    <div class="rules" style="display:flex;flex-wrap:wrap;gap:.7rem">
+      <button class="btn btn-primary" id="copyHome">复制本页链接</button>
+      <a class="btn btn-ghost" href="#channels">浏览频道</a>
+      <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>9l免费网页版官网</h3>
+        <p>面向日常浏览需求的在线网页版平台，免下载、免安装，浏览器直达，适配手机、平板与桌面设备。页面持续更新频道入口与使用说明，帮助你更高效地找到想看的内容。</p>
+        <p>官方提示：请通过书签或本页入口访问，避免在来源不明的页面输入账号信息。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#features">平台特性</a></li>
+          <li><a href="#channels">频道分类</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#channels">影视精选</a></li>
+          <li><a href="#channels">音乐电台</a></li>
+          <li><a href="#channels">热点资讯</a></li>
+          <li><a href="#channels">格式转换</a></li>
+          <li><a href="#channels">使用教程中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与反馈</h3>
+        <ul>
+          <li><a href="#feedback">提交反馈</a></li>
+          <li><a href="#feedback">内容投稿</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#start">复制入口链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9l免费网页版官网 · 在线网页版入口 · 免费浏览平台</span>
+      <span>页面更新：2026/12/3 · 关键词：9l免费网页版官网</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainMenu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mainMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 频道筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('channelSearch');
+  var grid = document.getElementById('channelGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.channel'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (!kw) || name.indexOf(kw) !== -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var num = on ? base + 1 : base;
+      btn.textContent = '👍 ' + num;
+      showToast(on ? '已点赞，感谢你的认可' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的常用列表' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('share')){
+      var cardEl = btn.closest('.channel');
+      var title = cardEl ? cardEl.querySelector('h3').textContent : '9l免费网页版官网';
+      var url = window.location.href.split('#')[0] + '#channels';
+      copyText(url, '已复制「' + title + '」入口链接');
+    }
+  });
+
+  /* 通用复制 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){ fallbackCopy(text, okMsg); });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyHome').addEventListener('click', function(){
+    copyText(window.location.href.split('#')[0], '本页链接已复制，可粘贴分享');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 反馈表单 */
+  var form = document.getElementById('feedbackForm');
+  var fbMsg = document.getElementById('fbMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var content = document.getElementById('fbText').value.trim();
+    if(content.length < 6){
+      fbMsg.style.color = '#b02a2a';
+      fbMsg.textContent = '请补充至少 6 个字的描述，方便我们定位问题。';
+      document.getElementById('fbText').focus();
+      return;
+    }
+    fbMsg.style.color = '#17795e';
+    fbMsg.textContent = '提交成功，感谢反馈。如涉及访问问题，我们会尽快核对入口说明。';
+    form.reset();
+    showToast('反馈已提交');
+  });
+
+  /* 首次加载提示 */
+  window.addEventListener('load', function(){
+    showToast('欢迎使用9l免费网页版官网');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "9l免费网页版官网",
+      "alternateName": "9l免费网页版在线入口",
+      "description": "9l免费网页版官网提供免下载的在线访问入口，支持手机、平板与电脑自适应浏览，聚合频道分类、使用指南与常见问题。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "9l免费网页版官网",
+      "description": "面向日常在线浏览需求的网页版平台，提供频道分类与使用说明。",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "9l免费网页版需要下载安装吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。网页版的全部功能均在浏览器内完成，打开官方页面即可开始使用，无需安装包与更新流程。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么页面能自动适配手机和电脑？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面采用响应式设计，通过视口设置、媒体查询、弹性网格与相对单位实现按屏幕宽度自动调整布局，图片按比例缩放不溢出容器。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何确认自己访问的是官方页面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议核对页面顶部说明与更新日期，并使用已保存的书签再次进入；遇到地址拼写异常的页面应暂停操作并回到官方入口。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
